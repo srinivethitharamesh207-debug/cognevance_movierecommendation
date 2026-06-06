@@ -1,0 +1,101 @@
+userId,userName,rank,movieId,title,genres,predicted_rating
+1,Alice,1,19,La La Land (2016),Comedy|Drama|Music|Romance,3.43
+1,Alice,2,15,Avengers: Endgame (2019),Action|Adventure|Drama,3.27
+1,Alice,3,39,There Will Be Blood (2007),Drama,3.26
+1,Alice,4,2,The Godfather (1972),Crime|Drama,3.22
+1,Alice,5,21,Blade Runner 2049 (2017),Drama|Mystery|Sci-Fi,3.2
+2,Bob,1,45,Sunset Boulevard (1950),Drama|Film-Noir,3.37
+2,Bob,2,13,The Lord of the Rings: FOTR (2001),Adventure|Drama|Fantasy,3.35
+2,Bob,3,39,There Will Be Blood (2007),Drama,3.3
+2,Bob,4,2,The Godfather (1972),Crime|Drama,3.13
+2,Bob,5,29,WALL-E (2008),Animation|Adventure|Family|Romance|Sci-Fi,3.12
+3,Carol,1,2,The Godfather (1972),Crime|Drama,3.23
+3,Carol,2,16,Joker (2019),Crime|Drama|Thriller,3.18
+3,Carol,3,4,Pulp Fiction (1994),Crime|Drama|Thriller,3.16
+3,Carol,4,25,Your Name (2016),Animation|Drama|Fantasy|Romance,3.06
+3,Carol,5,38,No Country for Old Men (2007),Crime|Drama|Thriller,2.99
+4,David,1,4,Pulp Fiction (1994),Crime|Drama|Thriller,3.39
+4,David,2,33,Jurassic Park (1993),Action|Adventure|Sci-Fi|Thriller,3.37
+4,David,3,5,Forrest Gump (1994),Comedy|Drama|Romance,3.08
+4,David,4,38,No Country for Old Men (2007),Crime|Drama|Thriller,3.04
+4,David,5,44,Rear Window (1954),Mystery|Thriller,2.9
+5,Eve,1,36,Memento (2000),Mystery|Thriller,3.64
+5,Eve,2,19,La La Land (2016),Comedy|Drama|Music|Romance,3.4
+5,Eve,3,35,The Truman Show (1998),Comedy|Drama|Sci-Fi,3.35
+5,Eve,4,20,Get Out (2017),Horror|Mystery|Thriller,3.21
+5,Eve,5,17,Parasite (2019),Drama|Thriller,3.2
+6,Frank,1,13,The Lord of the Rings: FOTR (2001),Adventure|Drama|Fantasy,3.7
+6,Frank,2,35,The Truman Show (1998),Comedy|Drama|Sci-Fi,3.65
+6,Frank,3,18,Whiplash (2014),Drama|Music,3.47
+6,Frank,4,29,WALL-E (2008),Animation|Adventure|Family|Romance|Sci-Fi,3.38
+6,Frank,5,5,Forrest Gump (1994),Comedy|Drama|Romance,3.31
+7,Grace,1,45,Sunset Boulevard (1950),Drama|Film-Noir,3.29
+7,Grace,2,9,Interstellar (2014),Adventure|Drama|Sci-Fi,3.23
+7,Grace,3,17,Parasite (2019),Drama|Thriller,3.17
+7,Grace,4,47,The Terminator (1984),Action|Sci-Fi,3.15
+7,Grace,5,30,The Lion King (1994),Animation|Adventure|Drama|Family,3.12
+8,Hank,1,1,The Shawshank Redemption (1994),Drama,3.23
+8,Hank,2,35,The Truman Show (1998),Comedy|Drama|Sci-Fi,3.18
+8,Hank,3,12,Schindler's List (1993),Biography|Drama|History,2.82
+8,Hank,4,14,Star Wars: A New Hope (1977),Action|Adventure|Fantasy,2.81
+8,Hank,5,9,Interstellar (2014),Adventure|Drama|Sci-Fi,2.75
+9,Iris,1,27,Toy Story (1995),Animation|Adventure|Comedy,3.31
+9,Iris,2,33,Jurassic Park (1993),Action|Adventure|Sci-Fi|Thriller,3.1
+9,Iris,3,29,WALL-E (2008),Animation|Adventure|Family|Romance|Sci-Fi,2.92
+9,Iris,4,45,Sunset Boulevard (1950),Drama|Film-Noir,2.84
+9,Iris,5,25,Your Name (2016),Animation|Drama|Fantasy|Romance,2.83
+10,Jack,1,38,No Country for Old Men (2007),Crime|Drama|Thriller,3.27
+10,Jack,2,23,Coco (2017),Animation|Adventure|Comedy,3.18
+10,Jack,3,41,Casablanca (1942),Drama|Romance|War,3.17
+10,Jack,4,47,The Terminator (1984),Action|Sci-Fi,3.05
+10,Jack,5,11,The Silence of the Lambs (1991),Crime|Drama|Thriller,3.05
+11,Kara,1,35,The Truman Show (1998),Comedy|Drama|Sci-Fi,3.57
+11,Kara,2,33,Jurassic Park (1993),Action|Adventure|Sci-Fi|Thriller,3.39
+11,Kara,3,34,Home Alone (1990),Comedy|Family,3.06
+11,Kara,4,16,Joker (2019),Crime|Drama|Thriller,2.9
+11,Kara,5,25,Your Name (2016),Animation|Drama|Fantasy|Romance,2.75
+12,Leo,1,48,Back to the Future (1985),Adventure|Comedy|Sci-Fi,3.1
+12,Leo,2,17,Parasite (2019),Drama|Thriller,3.07
+12,Leo,3,13,The Lord of the Rings: FOTR (2001),Adventure|Drama|Fantasy,3.03
+12,Leo,4,19,La La Land (2016),Comedy|Drama|Music|Romance,3.01
+12,Leo,5,39,There Will Be Blood (2007),Drama,2.98
+13,Maya,1,41,Casablanca (1942),Drama|Romance|War,3.62
+13,Maya,2,15,Avengers: Endgame (2019),Action|Adventure|Drama,3.52
+13,Maya,3,11,The Silence of the Lambs (1991),Crime|Drama|Thriller,3.45
+13,Maya,4,38,No Country for Old Men (2007),Crime|Drama|Thriller,3.39
+13,Maya,5,17,Parasite (2019),Drama|Thriller,3.26
+14,Nate,1,37,The Prestige (2006),Drama|Mystery|Sci-Fi|Thriller,3.57
+14,Nate,2,10,Fight Club (1999),Drama|Mystery|Thriller,3.57
+14,Nate,3,45,Sunset Boulevard (1950),Drama|Film-Noir,3.41
+14,Nate,4,1,The Shawshank Redemption (1994),Drama,3.33
+14,Nate,5,41,Casablanca (1942),Drama|Romance|War,3.27
+15,Olivia,1,19,La La Land (2016),Comedy|Drama|Music|Romance,3.43
+15,Olivia,2,25,Your Name (2016),Animation|Drama|Fantasy|Romance,3.27
+15,Olivia,3,33,Jurassic Park (1993),Action|Adventure|Sci-Fi|Thriller,3.18
+15,Olivia,4,21,Blade Runner 2049 (2017),Drama|Mystery|Sci-Fi,3.12
+15,Olivia,5,1,The Shawshank Redemption (1994),Drama,3.1
+16,Paul,1,19,La La Land (2016),Comedy|Drama|Music|Romance,3.45
+16,Paul,2,4,Pulp Fiction (1994),Crime|Drama|Thriller,3.33
+16,Paul,3,39,There Will Be Blood (2007),Drama,3.28
+16,Paul,4,21,Blade Runner 2049 (2017),Drama|Mystery|Sci-Fi,3.16
+16,Paul,5,41,Casablanca (1942),Drama|Romance|War,3.13
+17,Quinn,1,35,The Truman Show (1998),Comedy|Drama|Sci-Fi,3.39
+17,Quinn,2,34,Home Alone (1990),Comedy|Family,3.34
+17,Quinn,3,25,Your Name (2016),Animation|Drama|Fantasy|Romance,3.29
+17,Quinn,4,21,Blade Runner 2049 (2017),Drama|Mystery|Sci-Fi,3.15
+17,Quinn,5,28,Up (2009),Animation|Adventure|Comedy|Drama,2.91
+18,Rosa,1,10,Fight Club (1999),Drama|Mystery|Thriller,3.34
+18,Rosa,2,33,Jurassic Park (1993),Action|Adventure|Sci-Fi|Thriller,3.25
+18,Rosa,3,21,Blade Runner 2049 (2017),Drama|Mystery|Sci-Fi,3.2
+18,Rosa,4,11,The Silence of the Lambs (1991),Crime|Drama|Thriller,3.13
+18,Rosa,5,29,WALL-E (2008),Animation|Adventure|Family|Romance|Sci-Fi,3.02
+19,Sam,1,35,The Truman Show (1998),Comedy|Drama|Sci-Fi,3.61
+19,Sam,2,5,Forrest Gump (1994),Comedy|Drama|Romance,3.3
+19,Sam,3,4,Pulp Fiction (1994),Crime|Drama|Thriller,3.16
+19,Sam,4,1,The Shawshank Redemption (1994),Drama,3.08
+19,Sam,5,16,Joker (2019),Crime|Drama|Thriller,3.02
+20,Tina,1,24,Spider-Man: Into the Spider-Verse (2018),Animation|Action|Adventure,2.83
+20,Tina,2,21,Blade Runner 2049 (2017),Drama|Mystery|Sci-Fi,2.83
+20,Tina,3,22,Mad Max: Fury Road (2015),Action|Adventure|Sci-Fi,2.68
+20,Tina,4,50,Raiders of the Lost Ark (1981),Action|Adventure,2.64
+20,Tina,5,31,Titanic (1997),Drama|Romance,2.58
